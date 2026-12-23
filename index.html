@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ayush S — Personal Portfolio, Resume, and Bio-data (BCSL504 Web Technology Assignment 1).">
+  <title>Ayush S | Home</title>
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container navbar">
+      <a class="brand" href="index.html">Ayush S</a>
+
+      <nav aria-label="Main Navigation">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html" class="active" aria-current="page">Home</a></li>
+          <li><a href="resume.html">Resume</a></li>
+          <li><a href="biodata.html">Bio-data</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button type="button" class="menu-btn" id="mobileMenuBtn" aria-label="Menu">&#9776;</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Introduction -->
+    <section class="box intro-row" aria-labelledby="introHeading">
+      <div class="intro-text">
+        <h1 id="introHeading">Ayush S</h1>
+        <p class="subtitle">Full Stack Developer Engineer &bull; <abbr title="Bachelor of Engineering">B.E.</abbr> <abbr title="Computer Science and Engineering">CSE</abbr> Student</p>
+        <p>
+          I build web applications using <strong>Python</strong>, <strong>Node.js</strong>, and <strong>React</strong>, work with databases like <strong>PostgreSQL</strong> and <strong>Supabase</strong>, and deploy applications on <em>Google Cloud</em>, <em>Docker</em>, and <em>Vercel</em>.
+        </p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="resume.html">View Resume</a>
+          <a class="btn" href="biodata.html">View Bio-data</a>
+        </div>
+      </div>
+
+      <figure class="avatar-box">
+        <img class="profile-photo" src="tarun_photo1.jpg" alt="Photo of Ayush S" width="140" height="180">
+        <figcaption>Bengaluru, India</figcaption>
+      </figure>
+    </section>
+
+    <!-- Highlights -->
+    <section class="grid-2" aria-label="Overview">
+      <article class="box">
+        <h2>Current Experience</h2>
+        <p>
+          <strong>Protonetix Private Limited</strong><br>
+          Full Stack Developer Intern (<time datetime="2026-05">May 2026</time> &ndash; Currently)
+        </p>
+        <p>
+          Developing an <abbr title="Enterprise Resource Planning">ERP</abbr> Suite using <code>Next.js</code>, <code>TypeScript</code>, <code>Supabase</code> (<abbr title="Row Level Security">RLS</abbr>), and RESTful APIs deployed on Vercel.
+        </p>
+        <a href="resume.html#experience">Read more in Resume &rarr;</a>
+      </article>
+
+      <article class="box">
+        <h2>Education &amp; Bio-data</h2>
+        <p>
+          <strong>Bangalore Institute of Technology</strong><br>
+          B.E. in Computer Science and Engineering (<time datetime="2024">2024</time>&ndash;<time datetime="2028">2028</time>)
+        </p>
+        <p>
+          Current Score: <mark>7.14 CGPA</mark> &bull; 10<sup>th</sup> Grade: <b>98.4%</b>. View complete personal and academic particulars in my Bio-data.
+        </p>
+        <a href="biodata.html">Open Bio-data &rarr;</a>
+      </article>
+    </section>
+
+    <!-- Philosophy & Skills Summary -->
+    <section class="grid-2" aria-label="Skills and Quote">
+      <article class="box">
+        <h2>Technical Skills</h2>
+        <dl class="info-dl">
+          <dt>Languages</dt>
+          <dd>Python, JavaScript, TypeScript, HTML, CSS</dd>
+          <dt>Frameworks</dt>
+          <dd>React, Next.js, Angular, Node.js, Express, FastAPI</dd>
+          <dt>Database</dt>
+          <dd>PostgreSQL, Supabase</dd>
+          <dt>Cloud &amp; Tools</dt>
+          <dd>Google Cloud, Docker, Vercel, Git, Jira, VS Code, Antigravity</dd>
+        </dl>
+      </article>
+
+      <aside class="box">
+        <h2>About &amp; Certifications</h2>
+        <blockquote>
+          &ldquo;I enjoy solving problems and working with teams to build software that&rsquo;s easy and useful for people.&rdquo;
+          <cite>&mdash; Ayush S</cite>
+        </blockquote>
+        <ol class="clean-list">
+          <li>Python &mdash; <cite>Udemy</cite></li>
+          <li>Getting Started with Artificial Intelligence &mdash; <cite>IBM</cite></li>
+          <li>Google Cloud Data Analytics Certificate &mdash; <cite>Google</cite></li>
+        </ol>
+      </aside>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="box" id="contact" aria-labelledby="contactHeading">
+      <h2 id="contactHeading" class="section-title">Contact</h2>
+      <div class="grid-2">
+        <div>
+          <dl class="info-dl">
+            <dt>Email</dt>
+            <dd><a href="mailto:tarun.ms1707@gmail.com">tarun.ms1707@gmail.com</a></dd>
+            <dt>Phone</dt>
+            <dd><a href="tel:+919108170081">+91 9108170081</a></dd>
+            <dt>LinkedIn</dt>
+            <dd><a href="https://www.linkedin.com/in/tarun-m-s-316818334" target="_blank" rel="noopener noreferrer">linkedin.com/in/tarun-m-s-316818334</a></dd>
+            <dt>Location</dt>
+            <dd>#207, 13<sup>th</sup> Main, 6<sup>th</sup> Cross, D Group Layout, Sri Gandhadha Kavalu, Bengaluru, India</dd>
+          </dl>
+        </div>
+
+        <form id="contactForm" novalidate>
+          <div class="form-group">
+            <label for="senderName">Your Name</label>
+            <input type="text" id="senderName" name="senderName" placeholder="Enter your name" required>
+          </div>
+          <div class="form-group">
+            <label for="senderEmail">Your Email</label>
+            <input type="email" id="senderEmail" name="senderEmail" placeholder="name@example.com" required>
+          </div>
+          <div class="form-group">
+            <label for="inquiryTopic">Subject</label>
+            <select id="inquiryTopic" name="inquiryTopic">
+              <option value="Internship / Job Opportunity">Internship / Job Opportunity</option>
+              <option value="Project Collaboration">Project Collaboration</option>
+              <option value="General Inquiry">General Inquiry</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="senderMessage">Message</label>
+            <textarea id="senderMessage" name="senderMessage" rows="3" placeholder="Write a short message..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Send Message</button>
+          <div id="contactFeedback" class="form-message" role="status"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <span>&copy; <span id="currentYear">2026</span> Ayush S &mdash; Web Technology Lab (BCSL504)</span>
+      <span>
+        <a href="index.html">Home</a> &bull;
+        <a href="resume.html">Resume</a> &bull;
+        <a href="biodata.html">Bio-data</a>
+      </span>
+    </div>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

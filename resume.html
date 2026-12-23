@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Resume of Ayush S — Full Stack Developer Engineer.">
+  <title>Ayush S | Resume</title>
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container navbar">
+      <a class="brand" href="index.html">Ayush S</a>
+
+      <nav aria-label="Main Navigation">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="resume.html" class="active" aria-current="page">Resume</a></li>
+          <li><a href="biodata.html">Bio-data</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button type="button" class="menu-btn" id="mobileMenuBtn" aria-label="Menu">&#9776;</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="toolbar no-print">
+      <span class="muted"><a href="index.html">Home</a> / Resume</span>
+      <div>
+        <button type="button" class="btn btn-primary" data-print="true">Print Resume</button>
+        <a href="biodata.html" class="btn">View Bio-data</a>
+      </div>
+    </div>
+
+    <article class="box">
+      <!-- Header -->
+      <header class="intro-row">
+        <div class="intro-text">
+          <h1>Ayush S</h1>
+          <p class="subtitle">Full Stack Developer Engineer</p>
+          <p style="margin-bottom: 0.35rem;">
+            #207, 13<sup>th</sup> Main, 6<sup>th</sup> Cross, D Group Layout, Sri Gandhadha Kavalu, Bengaluru, India
+          </p>
+          <p style="margin-bottom: 0;">
+            <strong>Phone:</strong> <a href="tel:+919108170081">+91 9108170081</a> &bull;
+            <strong>Email:</strong> <a href="mailto:tarun.ms1707@gmail.com">tarun.ms1707@gmail.com</a> &bull;
+            <strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/tarun-m-s-316818334" target="_blank" rel="noopener noreferrer">tarun-m-s-316818334</a>
+          </p>
+        </div>
+
+        <figure class="avatar-box" style="width: 110px;">
+          <img class="profile-photo" src="tarun_photo1.jpg" alt="Photo of Ayush S" width="110" height="141">
+        </figure>
+      </header>
+
+      <hr>
+
+      <!-- Professional Summary -->
+      <section class="item-block">
+        <h2 class="section-title">Professional Summary</h2>
+        <p>
+          Full Stack Developer who builds web applications using <strong>Python</strong>, <strong>Node.js</strong>, and <strong>React</strong>. I work with databases like <strong>PostgreSQL</strong> and <strong>Supabase</strong> to keep data organized and secure, and I deploy applications using <em>Google Cloud</em>, <em>Docker</em>, and <em>Vercel</em>. I enjoy solving problems and working with teams to build software that is easy and useful for people.
+        </p>
+      </section>
+
+      <!-- Experience -->
+      <section class="item-block" id="experience">
+        <h2 class="section-title">Experience</h2>
+        <div class="item-head">
+          <div>
+            <strong>Protonetix Private Limited</strong> &mdash; <em>Intern (Full Stack Developer)</em>
+          </div>
+          <div class="muted">Bengaluru, India &bull; <time datetime="2026-05">May 2026</time> &ndash; Currently</div>
+        </div>
+        <ul class="clean-list">
+          <li>Developed an <abbr title="Enterprise Resource Planning">ERP</abbr> Suite website and gained hands-on experience in Full Stack Development.</li>
+          <li>Built end-to-end frontend and backend modules for an enterprise ERP and fintech platform using <code>Next.js</code>, <code>TypeScript</code>, and <code>JavaScript</code>.</li>
+          <li>Designed <code>PostgreSQL</code> schemas on <code>Supabase</code> with <abbr title="Row Level Security">RLS</abbr>, ensuring strict multi-tenant data isolation and secure financial records.</li>
+          <li>Developed RESTful APIs that automated core accounting workflows, authentication, and real-time financial data processing.</li>
+          <li>Deployed and optimized the platform on Vercel, working with product teams via Git and Jira to debug, test, and improve performance.</li>
+        </ul>
+      </section>
+
+      <!-- Projects -->
+      <section class="item-block" id="projects">
+        <h2 class="section-title">Projects</h2>
+
+        <div class="item-block">
+          <h3>1. Task Manager App (React + Node.js + PostgreSQL)</h3>
+          <p class="muted" style="margin-bottom: 0.35rem;"><i>A to-do app where users sign up, log in, and manage their own tasks.</i></p>
+          <ul class="clean-list">
+            <li>Built a full-stack task management app using React, Node.js/Express, and PostgreSQL.</li>
+            <li>Implemented user authentication with <abbr title="JSON Web Token">JWT</abbr> and secure password hashing.</li>
+            <li>Designed REST APIs for creating, updating, and deleting tasks with filters by status and due date.</li>
+          </ul>
+        </div>
+
+        <div class="item-block">
+          <h3>2. Job Application Tracker (Python FastAPI + Supabase + Docker)</h3>
+          <p class="muted" style="margin-bottom: 0.35rem;"><i>A dashboard where users track jobs they applied to, with statuses like Applied, Interview, and Offer.</i></p>
+          <ul class="clean-list">
+            <li>Developed a job tracking web app using React, FastAPI, and Supabase (PostgreSQL).</li>
+            <li>Built secure user login and per-user data access using Supabase Auth.</li>
+            <li>Containerized the application with Docker and deployed it on Google Cloud Run.</li>
+            <li>Added search, status filters, and a summary dashboard of application progress.</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Education -->
+      <section class="item-block" id="education">
+        <h2 class="section-title">Education</h2>
+        <div class="table-wrap">
+          <table>
+            <caption>Academic Qualifications</caption>
+            <thead>
+              <tr>
+                <th scope="col">Institution</th>
+                <th scope="col">City</th>
+                <th scope="col">Qualification</th>
+                <th scope="col">Year</th>
+                <th scope="col">Score</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Bangalore Institute of Technology</strong></td>
+                <td>Bengaluru, India</td>
+                <td><abbr title="Bachelor of Engineering">B.E.</abbr> (Computer Science and Engineering)</td>
+                <td>2024&ndash;2028</td>
+                <td><strong>7.14 CGPA</strong></td>
+              </tr>
+              <tr>
+                <td><strong>SRS PU College</strong></td>
+                <td rowspan="2">Chitradurga, India</td>
+                <td>Pre-University (1<sup>st</sup> and 2<sup>nd</sup> <abbr title="Pre-University Course">PUC</abbr>) &ndash; PCMB</td>
+                <td>2021&ndash;2023</td>
+                <td><strong>84.9%</strong></td>
+              </tr>
+              <tr>
+                <td><strong>Vidya Vikasa English Medium High School</strong></td>
+                <td>Grade 10</td>
+                <td>2021</td>
+                <td><strong>98.4%</strong></td>
+              </tr>
+            </tbody>
+            <tfoot>
+              <tr>
+                <td colspan="5">Currently pursuing B.E. in Computer Science and Engineering (2024&ndash;2028).</td>
+              </tr>
+            </tfoot>
+          </table>
+        </div>
+      </section>
+
+      <!-- Technical Skills -->
+      <section class="item-block" id="skills">
+        <h2 class="section-title">Technical Skills</h2>
+        <dl class="info-dl">
+          <dt>Languages &amp; Frameworks</dt>
+          <dd>Python, Node.js, Next.js, TypeScript, Express, FastAPI</dd>
+          <dt>Front End</dt>
+          <dd>JavaScript, HTML, CSS, React, Angular</dd>
+          <dt>Cloud &amp; DevOps</dt>
+          <dd>Google Cloud, Docker, Vercel</dd>
+          <dt>Version Control &amp; IDEs</dt>
+          <dd>Git, Jira, VS Code, Antigravity</dd>
+          <dt>Database &amp; Storage</dt>
+          <dd>Supabase, PostgreSQL</dd>
+          <dt>Soft Skills</dt>
+          <dd>Analytical Thinking, Attention to Detail, Problem Solving and Debugging, Team Collaboration</dd>
+        </dl>
+      </section>
+
+      <!-- Certifications & Languages -->
+      <section class="grid-2" style="margin-top: 1.25rem;">
+        <div>
+          <h2 class="section-title">Certifications &amp; Courses</h2>
+          <ol class="clean-list">
+            <li>Python &mdash; <cite>Udemy</cite></li>
+            <li>Getting Started with Artificial Intelligence &mdash; <cite>IBM</cite></li>
+            <li>Google Cloud Data Analytics Certificate &mdash; <cite>Google</cite></li>
+          </ol>
+        </div>
+
+        <div>
+          <h2 class="section-title">Languages</h2>
+          <ul class="clean-list">
+            <li><strong>English</strong> &mdash; Full Professional Proficiency</li>
+            <li><strong>Kannada</strong> &mdash; Full Professional Proficiency</li>
+          </ul>
+        </div>
+      </section>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <span>&copy; <span id="currentYear">2026</span> Ayush S &mdash; Resume</span>
+      <span>
+        <a href="index.html">Home</a> &bull;
+        <a href="resume.html">Resume</a> &bull;
+        <a href="biodata.html">Bio-data</a>
+      </span>
+    </div>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
